@@ -6,7 +6,7 @@ Sistema de pedidos de almuerzos de Práctica Profesionalizante I. El frontend (H
 
 ## Cómo levantarlo
 
-1. **Base de datos**: correr entero **`backend/db/pp1_pedidos-completo.sql`** (un solo archivo: script oficial + 44 platos + menús publicados de noviembre). Sirve para MySQL Workbench y para XAMPP.
+1. **Base de datos**: correr entero **`backend/db/pp1_pedidos-completo.sql`** (un solo archivo: script oficial + 44 platos + menús, asistencia y pedidos del 11/11 al 04/12). Sirve para MySQL Workbench y para XAMPP.
 2. **Contraseña de MySQL**: si tiene, cargarla en la variable de entorno `DB_PASSWORD` (nunca en el repo). XAMPP viene sin contraseña.
 3. **Backend** (Java 21): desde `backend/`, `./mvnw spring-boot:run`. Tiene que terminar en `Started PedidosApplication`.
 4. **Frontend**: abrir `frontend/login.html` con **Live Server** (o `npm start`, puerto 4173). No abrir los HTML con doble clic: los módulos necesitan un servidor local.

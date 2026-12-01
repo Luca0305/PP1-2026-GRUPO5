@@ -33,6 +33,7 @@ Tag final: `v4-entrega`.
 
 - Es el script oficial de la cátedra (`tp-pedidos.sql`) seguido de `datos-demo.sql`: 38 platos más para todo tipo de persona y menús **publicados** del 11/11 al 30/11/2026 con 12 opciones por día (los menús del script son de la semana del 26/10, que ya pasó).
 - Y al final `datos-noviembre.sql`: 6 empleados más y **asistencia y pedidos de 9 empleados del 11/11 al 30/11** (casi todos CONFIRMADOS, dos en BORRADOR), así el consolidado tiene qué contar apenas se abre. Martín queda sin datos de noviembre a propósito: es el usuario de la demo.
+- Y por último `datos-diciembre.sql`: menús publicados del 01/12 al 04/12 y la **asistencia y los pedidos confirmados de los mismos 9 empleados para esos días**, así la semana de la exposición (30/11 al 04/12) también tiene datos. Martín sigue sin datos.
 - Única diferencia con el oficial: intercalación `utf8mb4_unicode_ci` en vez de `utf8mb4_0900_ai_ci`, para que corra igual en MySQL 8 y en XAMPP (MariaDB). Las entidades no dependen de la intercalación: `ddl-auto=validate` pasa igual.
 - Los dos archivos separados siguen en `backend/db/` sin cambios (el oficial, tal cual lo dio la cátedra).
 - Verificación: `SELECT COUNT(*) FROM plato;` → **44** · `menu_dia` → **18** · `menu_plato` → **170** · `usuario` → **11** · `asistencia` → **133** · `pedido` → **39** · `pedido_dia` → **115**.
@@ -78,7 +79,7 @@ También se puede crear una cuenta nueva en **Registrate** (queda como EMPLEADO)
 
 ### Recorrido de la demo (15 min)
 
-**Ojo con las fechas:** las pantallas navegan solo el mes actual y hay menús hasta el 30/11. El jueves 19/11, después de las 10:00, la semana actual queda vacía (corte de las 10:00 + feriado del 20/11) → usar **Semana siguiente (23 al 27/11)**.
+**Ojo con las fechas:** las pantallas navegan solo el mes actual y hay menús hasta el 04/12 (el 08/12 es feriado). El jueves 19/11, después de las 10:00, la semana actual queda vacía (corte de las 10:00 + feriado del 20/11) → usar **Semana siguiente (23 al 27/11)**.
 
 1. **M1**: **registrar un usuario nuevo en vivo** e ingresar con él (y mostrar el error con clave incorrecta).
 2. **M2**: Asistencia → *Semana siguiente* → marcar lunes a miércoles → *Guardar*. Recargar: siguen marcados. El viernes 20/11 aparece como *Día de la Soberanía Nacional* (sale de `dia_no_laborable`).
